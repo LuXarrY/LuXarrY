@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560">
+  <style>
+    .f{font-family:'Nunito','Varela Round','Segoe UI',-apple-system,Arial,sans-serif}
+    .b{transform-box:fill-box;transform-origin:50% 100%;animation:eq 1s ease-in-out infinite}
+    .b2{animation-delay:-.25s}.b3{animation-delay:-.5s}.b4{animation-delay:-.75s}.b5{animation-delay:-.4s}.b6{animation-delay:-.15s}
+    @keyframes eq{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+    .prog{animation:pg 12s linear infinite}
+    @keyframes pg{from{width:0}to{width:330px}}
+    .knob{animation:kn 12s linear infinite}
+    @keyframes kn{from{transform:translateX(0)}to{transform:translateX(330px)}}
+    .reel{transform-box:fill-box;transform-origin:center;animation:sp 3s linear infinite}
+    @keyframes sp{to{transform:rotate(360deg)}}
+    .float{animation:fl 3.4s ease-in-out infinite}
+    .float2{animation:fl 4s ease-in-out infinite -1.5s}
+    @keyframes fl{50%{transform:translateY(-8px)}}
+  </style>
+  <defs>
+    <clipPath id="r"><rect width="1200" height="560" rx="28"/></clipPath>
+    <pattern id="dot" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="3" fill="#fff" opacity=".75"/></pattern>
+    <pattern id="ging" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect width="24" height="24" fill="#fff6dc"/><rect width="12" height="24" fill="#ffc8dc" opacity=".7"/><rect width="24" height="12" fill="#ffc8dc" opacity=".7"/>
+    </pattern>
+    <path id="heart" d="M0 8 C0 -4 -16 -6 -16 6 C-16 16 -4 22 0 28 C4 22 16 16 16 6 C16 -6 0 -4 0 8 Z"/>
+    <path id="spark" d="M0 -20 C2 -6 6 -2 20 0 C6 2 2 6 0 20 C-2 6 -6 2 -20 0 C-6 -2 -2 -6 0 -20 Z"/>
+  </defs>
+  <g clip-path="url(#r)" class="f">
+    <rect width="1200" height="560" fill="#ffe3ee"/>
+    <rect width="1200" height="560" fill="url(#dot)"/>
+    <path d="M0 506 q 15 -14 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 V560 H0Z" fill="url(#ging)" stroke="#7a3a57" stroke-width="3"/>
+
+    <!-- süsler -->
+    <use href="#heart" transform="translate(560 70) rotate(-14) scale(1.1)" fill="#ff7eb0" class="float"/>
+    <use href="#heart" transform="translate(76 470) rotate(12) scale(.8)" fill="none" stroke="#ff7eb0" stroke-width="3"/>
+    <use href="#spark" transform="translate(620 450) scale(.8)" fill="#ffd36e"/>
+    <use href="#spark" transform="translate(40 60) scale(.6)" fill="#fff"/>
+    <use href="#spark" transform="translate(1150 470) scale(.7)" fill="#fff"/>
+
+    <!-- sol: başlık -->
+    <g transform="translate(64 0)">
+      <rect x="0" y="62" width="300" height="40" rx="20" fill="#fff" stroke="#7a3a57" stroke-width="3"/>
+      <circle cx="26" cy="82" r="7" fill="#ff7eb0"/>
+      <text x="166" y="88" text-anchor="middle" font-size="17" font-weight="800" fill="#7a3a57">Discord onaylı müzik botu</text>
+
+      <text x="4" y="196" font-size="100" font-weight="900" fill="#7a3a57" stroke="#7a3a57" stroke-width="16" stroke-linejoin="round" letter-spacing="-2">Melodify</text>
+      <text x="0" y="190" font-size="100" font-weight="900" fill="#ff7eb0" stroke="#fff" stroke-width="5" paint-order="stroke" letter-spacing="-2">Melodify</text>
+
+      <text x="2" y="242" font-size="23" font-weight="700" fill="#7a3a57">tatlış müzik arkadaşın · ücretsiz · reklamsız · Türkçe</text>
+
+      <g font-size="17" font-weight="800" fill="#7a3a57">
+        <rect x="0" y="278" width="168" height="44" rx="14" fill="#fff" stroke="#7a3a57" stroke-width="3"/>
+        <text x="84" y="306" text-anchor="middle">✦ Akıllı Mix</text>
+        <rect x="180" y="278" width="168" height="44" rx="14" fill="#cdb6f2" stroke="#7a3a57" stroke-width="3"/>
+        <text x="264" y="306" text-anchor="middle">♪ Şarkı sözleri</text>
+        <rect x="360" y="278" width="150" height="44" rx="14" fill="#fff6dc" stroke="#7a3a57" stroke-width="3"/>
+        <text x="435" y="306" text-anchor="middle">/tahmin</text>
+
+        <rect x="0" y="334" width="150" height="44" rx="14" fill="#fff6dc" stroke="#7a3a57" stroke-width="3"/>
+        <text x="75" y="362" text-anchor="middle">/wrapped</text>
+        <rect x="162" y="334" width="170" height="44" rx="14" fill="#fff" stroke="#7a3a57" stroke-width="3"/>
+        <text x="247" y="362" text-anchor="middle">Web paneli</text>
+        <rect x="344" y="334" width="166" height="44" rx="14" fill="#ff7eb0" stroke="#7a3a57" stroke-width="3"/>
+        <text x="427" y="362" text-anchor="middle" fill="#fff">Kanal durumu</text>
+      </g>
+
+      <text x="2" y="428" font-size="18" font-weight="700" fill="#a0607e">/çal  ·  /sıra  ·  /sözler  ·  /akıllı-mix  ·  /tahmin</text>
+    </g>
+
+    <!-- sağ: şimdi çalıyor kartı -->
+    <g transform="translate(676 56)">
+      <rect x="10" y="14" width="456" height="388" rx="30" fill="#7a3a57" opacity=".18"/>
+      <rect x="0" y="0" width="456" height="388" rx="30" fill="#fff" stroke="#7a3a57" stroke-width="4"/>
+      <text x="32" y="50" font-size="15" font-weight="900" fill="#ff7eb0" letter-spacing="2">ŞİMDİ ÇALIYOR</text>
+      <g fill="#ff7eb0">
+        <rect class="b"    x="372" y="28" width="7" height="26" rx="3.5"/>
+        <rect class="b b2" x="384" y="28" width="7" height="26" rx="3.5"/>
+        <rect class="b b3" x="396" y="28" width="7" height="26" rx="3.5"/>
+        <rect class="b b4" x="408" y="28" width="7" height="26" rx="3.5"/>
+      </g>
+
+      <!-- kaset karakter -->
+      <g transform="translate(32 76)" class="float2">
+        <rect x="0" y="0" width="160" height="112" rx="18" fill="#cdb6f2" stroke="#7a3a57" stroke-width="4"/>
+        <rect x="14" y="12" width="132" height="58" rx="10" fill="#fff6dc" stroke="#7a3a57" stroke-width="3"/>
+        <rect x="14" y="12" width="132" height="14" rx="7" fill="#f4a7c3"/>
+        <path d="M52 46 q 7 -8 14 0 M94 46 q 7 -8 14 0" fill="none" stroke="#7a3a57" stroke-width="3.5" stroke-linecap="round"/>
+        <ellipse cx="46" cy="58" rx="8" ry="5" fill="#ff9fbd"/>
+        <ellipse cx="114" cy="58" rx="8" ry="5" fill="#ff9fbd"/>
+        <path d="M74 56 q 6 6 12 0" fill="none" stroke="#7a3a57" stroke-width="3" stroke-linecap="round"/>
+        <rect x="30" y="80" width="100" height="22" rx="11" fill="#fff" stroke="#7a3a57" stroke-width="3"/>
+        <g class="reel"><circle cx="52" cy="91" r="7" fill="#ff7eb0" stroke="#7a3a57" stroke-width="2.5"/><path d="M52 85 v12 M46 91 h12" stroke="#7a3a57" stroke-width="2"/></g>
+        <g class="reel"><circle cx="108" cy="91" r="7" fill="#ff7eb0" stroke="#7a3a57" stroke-width="2.5"/><path d="M108 85 v12 M102 91 h12" stroke="#7a3a57" stroke-width="2"/></g>
+      </g>
+
+      <text x="218" y="118" font-size="26" font-weight="900" fill="#7a3a57">Gece Yolculuğu</text>
+      <text x="218" y="148" font-size="18" font-weight="700" fill="#a0607e">Lo-fi Kaset</text>
+      <rect x="218" y="166" width="118" height="30" rx="15" fill="#ffe3ee"/>
+      <text x="277" y="186" text-anchor="middle" font-size="14" font-weight="800" fill="#7a3a57">✦ Akıllı Mix açık</text>
+
+      <!-- ilerleme -->
+      <rect x="32" y="232" width="392" height="10" rx="5" fill="#ffe3ee"/>
+      <rect class="prog" x="32" y="232" width="200" height="10" rx="5" fill="#ff7eb0"/>
+      <circle class="knob" cx="32" cy="237" r="10" fill="#fff" stroke="#7a3a57" stroke-width="3"/>
+      <text x="32" y="270" font-size="14" font-weight="700" fill="#a0607e">1:24</text>
+      <text x="424" y="270" text-anchor="end" font-size="14" font-weight="700" fill="#a0607e">3:12</text>
+
+      <!-- kontroller -->
+      <g transform="translate(228 322)">
+        <path d="M-112 -12 v24 M-108 0 l20 -13 v26z" fill="#7a3a57" stroke="#7a3a57" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+        <circle r="36" fill="#ff7eb0" stroke="#7a3a57" stroke-width="4"/>
+        <rect x="-12" y="-14" width="8" height="28" rx="3" fill="#fff"/>
+        <rect x="4" y="-14" width="8" height="28" rx="3" fill="#fff"/>
+        <path d="M112 -12 v24 M108 0 l-20 -13 v26z" fill="#7a3a57" stroke="#7a3a57" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+</svg>

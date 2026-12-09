@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150">
+  <style>
+    .f{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif}
+    .slide{animation:sl 6s ease-in-out infinite alternate}
+    @keyframes sl{to{transform:translateX(720px)}}
+  </style>
+  <defs><clipPath id="r"><rect width="1200" height="150" rx="28"/></clipPath></defs>
+  <g clip-path="url(#r)" class="f">
+    <rect width="1200" height="150" fill="#101014"/>
+    <rect x="240" y="138" width="720" height="4" rx="2" fill="#24222c"/>
+    <g class="slide"><rect x="240" y="136" width="120" height="8" rx="4" fill="#6f00ff"/><rect x="330" y="136" width="30" height="8" rx="4" fill="#ff7eb0"/></g>
+    <text x="600" y="72" text-anchor="middle" font-size="34" font-weight="800" fill="#fff" letter-spacing="-.5">Kodla geliştir, <tspan fill="#ff7eb0">tasarımla güzelleştir.</tspan></text>
+    <text x="600" y="106" text-anchor="middle" font-size="17" fill="#8e8b9c">— luxarryy · Kod yazarken kahve içmeyi unutuyorum ☕</text>
+  </g>
+</svg>
