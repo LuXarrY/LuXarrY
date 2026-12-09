@@ -29,7 +29,7 @@
     <path d="M0 506 q 15 -14 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 V560 H0Z" fill="url(#ging)" stroke="#7a3a57" stroke-width="3"/>
 
     <!-- süsler -->
-    <use href="#heart" transform="translate(560 70) rotate(-14) scale(1.1)" fill="#ff7eb0" class="float"/>
+    <g transform="translate(560 70) rotate(-14) scale(1.1)"><use href="#heart" fill="#ff7eb0" class="float"/></g>
     <use href="#heart" transform="translate(76 470) rotate(12) scale(.8)" fill="none" stroke="#ff7eb0" stroke-width="3"/>
     <use href="#spark" transform="translate(620 450) scale(.8)" fill="#ffd36e"/>
     <use href="#spark" transform="translate(40 60) scale(.6)" fill="#fff"/>
@@ -78,7 +78,7 @@
       </g>
 
       <!-- kaset karakter -->
-      <g transform="translate(32 76)" class="float2">
+      <g transform="translate(32 76)"><g class="float2">
         <rect x="0" y="0" width="160" height="112" rx="18" fill="#cdb6f2" stroke="#7a3a57" stroke-width="4"/>
         <rect x="14" y="12" width="132" height="58" rx="10" fill="#fff6dc" stroke="#7a3a57" stroke-width="3"/>
         <rect x="14" y="12" width="132" height="14" rx="7" fill="#f4a7c3"/>
@@ -89,7 +89,7 @@
         <rect x="30" y="80" width="100" height="22" rx="11" fill="#fff" stroke="#7a3a57" stroke-width="3"/>
         <g class="reel"><circle cx="52" cy="91" r="7" fill="#ff7eb0" stroke="#7a3a57" stroke-width="2.5"/><path d="M52 85 v12 M46 91 h12" stroke="#7a3a57" stroke-width="2"/></g>
         <g class="reel"><circle cx="108" cy="91" r="7" fill="#ff7eb0" stroke="#7a3a57" stroke-width="2.5"/><path d="M108 85 v12 M102 91 h12" stroke="#7a3a57" stroke-width="2"/></g>
-      </g>
+      </g></g>
 
       <text x="218" y="118" font-size="26" font-weight="900" fill="#7a3a57">Gece Yolculuğu</text>
       <text x="218" y="148" font-size="18" font-weight="700" fill="#a0607e">Lo-fi Kaset</text>

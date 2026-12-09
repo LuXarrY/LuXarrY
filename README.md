@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://naxesoft.com"><img src="https://img.shields.io/badge/naxesoft.com-6F00FF?style=for-the-badge&logoColor=white" alt="naxesoft.com" /></a>
   <a href="https://naxesoft.com/melodify"><img src="https://img.shields.io/badge/Melodify-FF7EB0?style=for-the-badge&logo=discord&logoColor=white" alt="Melodify" /></a>
+  <a href="https://vlcross.com"><img src="https://img.shields.io/badge/vlcross.com-6D4DFF?style=for-the-badge&logo=valorant&logoColor=white" alt="vlcross.com" /></a>
   <a href="https://discord.com/users/918228949551697960"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
   <img src="https://komarev.com/ghpvc/?username=LuXarrY&color=6f00ff&style=for-the-badge&label=G%C3%96R%C3%9CNT%C3%9CLENME" alt="Profil görüntülenme" />
 </p>
@@ -24,7 +25,7 @@ const luxarryy = {
     discord: ["discord.js", "Lavalink"],
     design: ["Photoshop", "Illustrator", "After Effects", "Premiere Pro", "Adobe XD"],
   },
-  building: ["NaxeSoft", "Melodify"],
+  building: ["NaxeSoft", "Melodify", "vlcross"],
   funFact: "Kod yazarken kahve içmeyi unutuyorum ☕",
 };
 ```
@@ -47,6 +48,12 @@ const luxarryy = {
   <a href="https://naxesoft.com/melodify"><img src="https://img.shields.io/badge/Sunucuna%20Ekle-FF7EB0?style=for-the-badge&logo=discord&logoColor=white" alt="Sunucuna ekle" /></a>
   <a href="https://top.gg/bot/939264468825821294"><img src="https://img.shields.io/badge/top.gg-Oy%20Ver-7A3A57?style=for-the-badge" alt="top.gg'de oy ver" /></a>
 </p>
+
+<br />
+
+<a href="https://vlcross.com">
+  <img src="./assets/vlcross.svg" width="100%" alt="vlcross — Valorant crosshair kodlarını keşfet, paylaş, kopyala" />
+</a>
 
 <br />
 

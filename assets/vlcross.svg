@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560">
+  <style>
+    .f{font-family:'Bricolage Grotesque','Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif}
+    .c{opacity:0;animation:up .55s ease-out forwards}
+    @keyframes up{from{opacity:0}to{opacity:1}}
+    .toast{animation:ts 4s ease-in-out infinite}
+    @keyframes ts{0%,55%,100%{opacity:0;transform:translateY(8px)}62%,90%{opacity:1;transform:none}}
+    .press{animation:pr 4s ease-in-out infinite}
+    @keyframes pr{0%,50%,62%,100%{transform:none}55%{transform:translate(4px,4px)}}
+    .aim{transform-box:fill-box;transform-origin:center;animation:am 4s ease-in-out infinite}
+    @keyframes am{0%,100%{transform:translate(0,0)}25%{transform:translate(18px,-10px)}50%{transform:translate(-12px,8px)}75%{transform:translate(8px,12px)}}
+  </style>
+  <defs>
+    <clipPath id="r"><rect width="1200" height="560" rx="28"/></clipPath>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".045" stroke-width="1"/></pattern>
+  </defs>
+  <g clip-path="url(#r)" class="f">
+    <rect width="1200" height="560" fill="#0e1226"/>
+    <rect width="1200" height="560" fill="url(#grid)"/>
+    <rect x="0" y="0" width="560" height="560" fill="#6d4dff"/>
+    <path d="M560 0 V560" stroke="#0e1226" stroke-width="6"/>
+
+    <!-- sol: marka -->
+    <g transform="translate(64 64)">
+      <rect x="6" y="6" width="88" height="88" rx="22" fill="#0e1226"/>
+      <rect x="0" y="0" width="88" height="88" rx="22" fill="#0b0b0f" stroke="#0e1226" stroke-width="3"/>
+      <g fill="#fff" transform="translate(9 9) scale(.7)">
+        <rect x="44" y="6" width="12" height="27" rx="3"/><rect x="44" y="67" width="12" height="27" rx="3"/>
+        <rect x="6" y="44" width="27" height="12" rx="3"/><rect x="67" y="44" width="27" height="12" rx="3"/>
+        <rect x="44" y="44" width="12" height="12" rx="3"/>
+      </g>
+    </g>
+    <text x="60" y="262" font-size="112" font-weight="800" fill="#0e1226" letter-spacing="-5">vlcross</text>
+    <text x="56" y="256" font-size="112" font-weight="800" fill="#ffffff" letter-spacing="-5">vlcross</text>
+    <text x="64" y="306" font-size="23" font-weight="600" fill="#ffffff">Valorant crosshair kodlarını keşfet,</text>
+    <text x="64" y="336" font-size="23" font-weight="600" fill="#ffffff">paylaş ve tek tıkla kopyala.</text>
+
+    <g font-size="16" font-weight="800">
+      <rect x="70" y="378" width="160" height="44" rx="12" fill="#0e1226"/>
+      <rect x="64" y="372" width="160" height="44" rx="12" fill="#ffd23f" stroke="#0e1226" stroke-width="3"/>
+      <text x="144" y="400" text-anchor="middle" fill="#0e1226">vlcross.com  →</text>
+      <rect x="248" y="378" width="120" height="44" rx="12" fill="#0e1226"/>
+      <rect x="242" y="372" width="120" height="44" rx="12" fill="#ffffff" stroke="#0e1226" stroke-width="3"/>
+      <text x="302" y="400" text-anchor="middle" fill="#0e1226">TR · EN</text>
+    </g>
+    <text x="64" y="506" font-size="13" font-weight="600" fill="#ffffff" fill-opacity=".7">Riot Games ile bağlantılı değildir.</text>
+
+    <!-- sağ: crosshair vitrini 3 x 2 -->
+    <g transform="translate(608 56)">
+      <!-- kart şablonu: 168x196, sert gölge -->
+      <g class="c" style="animation-delay:.05s">
+        <rect x="7" y="7" width="168" height="196" rx="18" fill="#060914"/>
+        <rect width="168" height="196" rx="18" fill="#161b3a" stroke="#ffd23f" stroke-width="3"/>
+        <rect x="14" y="14" width="140" height="110" rx="12" fill="#20264f"/>
+        <circle cx="84" cy="69" r="5" fill="#ffd23f"/>
+        <rect x="14" y="138" width="64" height="24" rx="8" fill="#ffd23f"/>
+        <text x="46" y="155" text-anchor="middle" font-size="13" font-weight="800" fill="#0e1226">Nokta</text>
+        <text x="14" y="184" font-size="15" font-weight="700" fill="#fff">Sade Nokta</text>
+      </g>
+      <g class="c" style="animation-delay:.15s" transform="translate(188 0)">
+        <rect x="7" y="7" width="168" height="196" rx="18" fill="#060914"/>
+        <rect width="168" height="196" rx="18" fill="#161b3a" stroke="#ff6b4a" stroke-width="3"/>
+        <rect x="14" y="14" width="140" height="110" rx="12" fill="#20264f"/>
+        <g fill="#ff6b4a"><rect x="81" y="44" width="6" height="16" rx="1"/><rect x="81" y="78" width="6" height="16" rx="1"/><rect x="59" y="66" width="16" height="6" rx="1"/><rect x="93" y="66" width="16" height="6" rx="1"/></g>
+        <rect x="14" y="138" width="54" height="24" rx="8" fill="#ff6b4a"/>
+        <text x="41" y="155" text-anchor="middle" font-size="13" font-weight="800" fill="#0e1226">Artı</text>
+        <text x="14" y="184" font-size="15" font-weight="700" fill="#fff">Klasik Artı</text>
+      </g>
+      <g class="c" style="animation-delay:.25s" transform="translate(376 0)">
+        <rect x="7" y="7" width="168" height="196" rx="18" fill="#060914"/>
+        <rect width="168" height="196" rx="18" fill="#161b3a" stroke="#2ee6a6" stroke-width="3"/>
+        <rect x="14" y="14" width="140" height="110" rx="12" fill="#20264f"/>
+        <g fill="#2ee6a6"><rect x="82" y="54" width="4" height="9"/><rect x="82" y="75" width="4" height="9"/><rect x="69" y="67" width="9" height="4"/><rect x="90" y="67" width="9" height="4"/></g>
+        <rect x="14" y="138" width="64" height="24" rx="8" fill="#2ee6a6"/>
+        <text x="46" y="155" text-anchor="middle" font-size="13" font-weight="800" fill="#0e1226">Küçük</text>
+        <text x="14" y="184" font-size="15" font-weight="700" fill="#fff">Mini Cross</text>
+      </g>
+
+      <g class="c" style="animation-delay:.35s" transform="translate(0 222)">
+        <rect x="7" y="7" width="168" height="196" rx="18" fill="#060914"/>
+        <rect width="168" height="196" rx="18" fill="#161b3a" stroke="#4da8ff" stroke-width="3"/>
+        <rect x="14" y="14" width="140" height="110" rx="12" fill="#20264f"/>
+        <g fill="#4da8ff" stroke="#000" stroke-width="2"><rect x="81" y="46" width="6" height="14"/><rect x="81" y="78" width="6" height="14"/><rect x="61" y="66" width="14" height="6"/><rect x="93" y="66" width="14" height="6"/></g>
+        <rect x="14" y="138" width="96" height="24" rx="8" fill="#4da8ff"/>
+        <text x="62" y="155" text-anchor="middle" font-size="13" font-weight="800" fill="#0e1226">Dış çizgili</text>
+        <text x="14" y="184" font-size="15" font-weight="700" fill="#fff">Outline Pro</text>
+      </g>
+      <g class="c" style="animation-delay:.45s" transform="translate(188 222)">
+        <rect x="7" y="7" width="168" height="196" rx="18" fill="#060914"/>
+        <rect width="168" height="196" rx="18" fill="#161b3a" stroke="#b98bff" stroke-width="3"/>
+        <rect x="14" y="14" width="140" height="110" rx="12" fill="#20264f"/>
+        <g fill="#b98bff"><rect x="79" y="40" width="10" height="20" rx="2"/><rect x="79" y="78" width="10" height="20" rx="2"/><rect x="55" y="64" width="20" height="10" rx="2"/><rect x="93" y="64" width="20" height="10" rx="2"/></g>
+        <rect x="14" y="138" width="60" height="24" rx="8" fill="#b98bff"/>
+        <text x="44" y="155" text-anchor="middle" font-size="13" font-weight="800" fill="#0e1226">Kalın</text>
+        <text x="14" y="184" font-size="15" font-weight="700" fill="#fff">Bold Cross</text>
+      </g>
+      <!-- kopyala kartı -->
+      <g class="c" style="animation-delay:.55s" transform="translate(376 222)">
+        <rect x="7" y="7" width="168" height="196" rx="18" fill="#060914"/>
+        <rect width="168" height="196" rx="18" fill="#161b3a" stroke="#ff7ab8" stroke-width="3"/>
+        <rect x="14" y="14" width="140" height="110" rx="12" fill="#20264f"/>
+        <g class="aim"><circle cx="84" cy="69" r="13" fill="none" stroke="#ff7ab8" stroke-width="3"/><circle cx="84" cy="69" r="3" fill="#ff7ab8"/></g>
+        <g class="press">
+          <rect x="14" y="138" width="140" height="40" rx="10" fill="#ff7ab8" stroke="#0e1226" stroke-width="3"/>
+          <text x="84" y="164" text-anchor="middle" font-size="15" font-weight="800" fill="#0e1226">Kodu kopyala</text>
+        </g>
+        <g class="toast">
+          <rect x="14" y="138" width="140" height="40" rx="10" fill="#2ee6a6" stroke="#0e1226" stroke-width="3"/>
+          <text x="84" y="164" text-anchor="middle" font-size="15" font-weight="800" fill="#0e1226">✓ Kopyalandı</text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
